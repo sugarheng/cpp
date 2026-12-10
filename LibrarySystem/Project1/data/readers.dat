@@ -1,0 +1,6 @@
+# LibrarySystem readers v1  (TYPE|id|name|department|maxBorrow|unpaidFine|detail)
+STUDENT|2025001|张明|计算机科学与技术学院|5|0.00|2025级
+STUDENT|2025002|李思|软件学院|5|0.00|2025级
+STUDENT|2025003|王雨|数学学院|5|2.50|2024级
+TEACHER|T1001|陈老师|计算机科学与技术学院|10|0.00|副教授
+TEACHER|T1002|刘老师|外国语学院|10|0.00|讲师

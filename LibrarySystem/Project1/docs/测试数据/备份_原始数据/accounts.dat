@@ -1,0 +1,4 @@
+# LibrarySystem accounts v1  (username|passwordHash|ROLE|readerId)
+admin|ab51c38311eebbc6|ADMIN|
+student01|77cb586c406c8c14|STUDENT|2025001
+teacher01|77cb586c406c8c14|TEACHER|T1001
